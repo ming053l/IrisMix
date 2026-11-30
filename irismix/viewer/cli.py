@@ -1,3 +1,5 @@
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
+# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
 """IrisMix viewer: an interactive web app for composing, rendering and editing makeup looks.
 
   python scripts/viewer.py                       # http://localhost:7007   (or: irismix-viewer after pip install -e .)

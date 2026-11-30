@@ -1,3 +1,5 @@
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
+# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
 """CPU smoke test (no GPU, no diffusion weights): imports, layer algebra, the LayerBeauty loader, and the CPU part of the
 inference path on a bundled LayerBeauty pair -- transfer rules + warp (pipeline.paste), renderer conditions
 (pipeline.look_item, render_steps.prepare), the masked-residual paste-back with an identity render (render_steps.compose_full) and the

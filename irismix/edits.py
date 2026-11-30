@@ -1,3 +1,5 @@
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
+# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
 """Layer edits by plain alpha-over (numpy, CPU): a layer (alpha (H, W) in [0, 1], F (H, W, 3) in [0, 1]) over a target T.
 These are the formulas of the paper's layer edits:
   compose(at, F, T, s)          out = s alpha F + (1 - s alpha) T                 (strength s; alpha clipped to [0, 1])

@@ -1,3 +1,5 @@
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
+# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
 """Write the example IrisMix workflow for ComfyUI in both formats:
   irismix_workflow.json      UI format (drag onto the ComfyUI canvas)
   irismix_workflow_api.json  API format (POST /prompt)

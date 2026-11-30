@@ -1,3 +1,5 @@
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
+# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
 """Look recommendation scores: an aesthetic score of the made-up face and a colour-harmony score of the look for that face.
 
   aesthetic  the LAION improved aesthetic predictor (Apache-2.0; an MLP on CLIP ViT-L/14 image embeddings, 1-10 scale) on

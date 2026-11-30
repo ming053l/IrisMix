@@ -1,3 +1,5 @@
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
+# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
 """Decomposer: decomposition of a reference photo into (bare face, makeup layer) with one network evaluation.
 
 FLUX.2-klein-4B + the decomposer LoRA (flux.OneStep, decomposition task; its checkpoint keys use the letter E): the reference is cropped to a face-centred square (1.9 x the

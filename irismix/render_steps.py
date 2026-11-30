@@ -1,3 +1,5 @@
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
+# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
 """Renderer inference helpers: reference-layer quantities of a look (warp, design units, layer crops, caption), the
 512-crop preparation (K / A cut to the design, Omega) and the masked-residual paste-back at full resolution. Conditions are
 built exactly like the training data (conditions.py) on the source.

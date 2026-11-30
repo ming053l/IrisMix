@@ -1,3 +1,5 @@
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
+# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
 """CPU test of the viewer (no GPU, no diffusion weights): the HTTP API end to end with a warp-only look. The exact LayerBeauty
 layer of the bundled reference is put into the engine's decomposition cache, so no decomposition is run; then upload, transfer,
 the result images, and the exact export (checked against pipeline.apply_edits).

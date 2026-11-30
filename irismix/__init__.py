@@ -1,3 +1,5 @@
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
+# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
 """IrisMix: compositional makeup transfer with layered diffusion transformers.
 
   config         model ids, weight paths, cache directory and the renderer sampler (sigma 0.65, one Euler step, Omega 2 px)
@@ -14,8 +16,12 @@
   pipeline       a look = source + per-part references, end to end (used by infer.py, the irismix-infer command)
   layer_recover  closed-form layer (alpha~, F') of a render
   edits          layer edits (strength, part toggles, recolour, hue rotation) by plain alpha-over
+  terms          licence (CC BY-NC 4.0) and terms of use: printed at import, written into saved PNGs, shown in Studio
   viewer         interactive browser app (scripts/viewer.py): compose, render and edit looks over an SSH-forwarded port
 
 numpy / OpenCV / PIL at import time; torch, transformers, diffusers and mediapipe are imported when first needed."""
 
 __version__ = '1.0.0'
+
+from .terms import LICENSE as __license__, TERMS as __terms__, CITATION as __citation__, notice as _notice
+_notice()

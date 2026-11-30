@@ -1,3 +1,5 @@
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
+# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
 """IrisMix inference: source photo + per-part reference photos -> made-up photo and its makeup layer.
 
   # whole look from one reference
@@ -70,6 +72,7 @@ def main():
     from irismix import rules
     from irismix import decomposer as DEC, flux, pipeline as PL, render_steps as RD, layer_recover as LR
     from irismix.utils import to_uint8
+    from irismix.terms import png_info
     rules.LMK_FALLBACK = True                                    # in-the-wild photos: low-confidence landmark retry
     S = read_rgb(a.src)
     # group parts by reference file: one decomposition per reference, a reference may supply several parts
@@ -91,7 +94,7 @@ def main():
         C, av, _ = PL.paste(S, refs)
     except ValueError as e:
         sys.exit(f'{a.src}: {e}')
-    Image.fromarray(to_uint8(C)).save(f"{a.out}/paste.png", compress_level=1)
+    Image.fromarray(to_uint8(C)).save(f"{a.out}/paste.png", compress_level=1, pnginfo=png_info())
     if a.warp_only: print('warp-only composite ->', f'{a.out}/paste.png'); rules.close_models(); return
 
     # ---- renderer: one-step render inside Omega, masked residual paste-back
@@ -104,18 +107,18 @@ def main():
     torch.cuda.empty_cache() if torch.cuda.is_available() else None
     H5 = RD.render_one(rm, arr, it['text'], sigma=a.sigma, steps=a.steps, seed=a.seed)
     I, _ = RD.compose_full(S, C, H5, info, av)
-    Image.fromarray(to_uint8(I)).save(f'{a.out}/result.png', compress_level=1)   # lossless; level 1 writes ~4x faster
+    Image.fromarray(to_uint8(I)).save(f'{a.out}/result.png', compress_level=1, pnginfo=png_info())   # lossless; level 1 writes ~4x faster
 
     # ---- closed-form layer of the render
     at, F = LR.layer_from_render(I, S, it['A'], av)
     LR.save(f'{a.out}/layer.npz', at, F)
-    Image.fromarray(np.dstack([to_uint8(F), to_uint8(at)])).save(f'{a.out}/layer.png', compress_level=1)
+    Image.fromarray(np.dstack([to_uint8(F), to_uint8(at)])).save(f'{a.out}/layer.png', compress_level=1, pnginfo=png_info())
     print('caption:', it['text']); print('saved', f'{a.out}/result.png', f'{a.out}/layer.npz')
 
     # ---- optional edits (plain alpha-over of the edited layer on the source)
     if a.strength != 1.0 or a.recolour or a.hue or a.off:
         E, _, _ = PL.apply_edits(at, F, S, PL.part_masks(S), a.strength, a.off, rec, hue)
-        Image.fromarray(to_uint8(E)).save(f'{a.out}/edited.png', compress_level=1); print('saved', f'{a.out}/edited.png')
+        Image.fromarray(to_uint8(E)).save(f'{a.out}/edited.png', compress_level=1, pnginfo=png_info()); print('saved', f'{a.out}/edited.png')
     rules.close_models()
 
 

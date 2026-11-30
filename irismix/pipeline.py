@@ -1,3 +1,5 @@
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
+# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
 """A look = a source photo + references, each supplying some parts ('lips', 'eyes', 'brows', 'face', 'forehead') or the
 whole layer (parts None). End to end:
   1. the decomposer splits every reference photo into (bare, layer)                         decompose()

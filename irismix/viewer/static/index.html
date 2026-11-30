@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- IrisMix Studio - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0. Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956 (see irismix/terms.py). -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -167,6 +168,8 @@ select { flex: 1; appearance: none; -webkit-appearance: none; border: 1px solid 
 #status { display: flex; gap: 16px; padding: 8px 6px 0; font-size: 11px; color: var(--faint); font-family: var(--mono); }
 #status b { color: var(--sub); font-weight: 500; }
 #status { align-items: center; }
+#terms { padding: 6px 6px 0; font-size: 10.5px; line-height: 1.45; color: var(--faint); }
+#terms a { color: var(--sub); }
 .mini { border: 1px solid var(--line2); background: #fff; color: var(--sub); font-size: 11px; padding: 2px 10px; border-radius: 99px; cursor: pointer; font-family: var(--font); }
 .mini:hover { border-color: var(--rose); color: var(--rose-d); }
 #zoombox { position: absolute; right: 14px; bottom: 50px; z-index: 3; display: flex; flex-direction: column; gap: 4px; }
@@ -310,6 +313,7 @@ header select { border: 1px solid var(--line2); background: #fff url("data:image
   <div id="sheet"><div class="top"><b id="sheet-title"></b><button class="btn sm" id="sheet-close" data-i18n="sheet.close">Close</button></div><div class="cards" id="sheet-cards"></div><div class="overall" id="sheet-overall"></div></div>
   <div id="zoombox"><button id="z-in" data-i18n-title="zoom.in">+</button><button id="z-out" data-i18n-title="zoom.out">−</button><button id="b-fit" data-i18n-title="zoom.fit">⤢</button></div>
   <div id="status"><span><span data-i18n="status.stage">stage</span> <b id="s-stage">idle</b></span><span><span data-i18n="status.size">size</span> <b id="s-size">–</b></span><span><span data-i18n="status.zoom">zoom</span> <b id="s-zoom">–</b></span><span><span data-i18n="status.edit">edit</span> <b id="s-edit">–</b></span><span><span data-i18n="status.mem">memory</span> <b id="s-mem">–</b></span><span id="s-pix"></span><span style="flex:1"></span><button class="mini" id="b-free" data-i18n="btn.free" data-i18n-title="btn.free_tip">Free memory</button></div>
+  <div id="terms" data-i18n-html="terms.line"></div>
   <div id="toast"></div>
 </main>
 

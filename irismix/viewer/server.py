@@ -1,3 +1,5 @@
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
+# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
 """HTTP server of the IrisMix viewer (standard library only): a single-page web app plus a small JSON / PNG API.
 
   GET  /                          the web app (static/index.html; static/i18n.js holds its English, Chinese, Japanese and
@@ -31,6 +33,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageOps
 
 from irismix import config, layer_recover as LR, edits as ED
+from irismix.terms import png_info
 from irismix.utils import to_uint8
 from irismix.viewer.engine import SLOTS
 
@@ -42,7 +45,7 @@ IMG_EXT = ('.png', '.jpg', '.jpeg', '.webp')
 
 
 def png(x):
-    b = io.BytesIO(); Image.fromarray(x).save(b, 'PNG', compress_level=1); return b.getvalue()
+    b = io.BytesIO(); Image.fromarray(x).save(b, 'PNG', compress_level=1, pnginfo=png_info()); return b.getvalue()
 
 
 def read_file(path):
@@ -239,7 +242,7 @@ class App:
                 x, y = (k % cols) * S, (k // cols) * S; grid.paste(Image.fromarray(r['crop']), (x, y))
                 d.rectangle([x + 6, y + 6, x + 40, y + 40], fill='white'); d.text((x + 17, y + 16), str(k + 1), fill='black')
             with tempfile.TemporaryDirectory(prefix='irismix_stylist_') as tmp:
-                f = os.path.join(tmp, 'looks.png'); grid.save(f)
+                f = os.path.join(tmp, 'looks.png'); grid.save(f, pnginfo=png_info())
                 rank = self.stylist.ask(f, n, p.get('lang', 'en'))
             self.vlm = [dict(i=top[int(x['look']) - 1]['i'], name=top[int(x['look']) - 1]['name'], reason=x.get('reason', ''))
                         for x in rank if 1 <= int(x.get('look', 0)) <= n]
@@ -280,10 +283,10 @@ class App:
             for a, F in layers: img = ED.compose(a, F, img)
             img = to_uint8(img)
             d = os.path.join(self.out_dir, time.strftime('%Y%m%d-%H%M%S')); os.makedirs(d, exist_ok=True)
-            Image.fromarray(img).save(f'{d}/edited.png')
-            Image.fromarray(to_uint8(o['result'])).save(f'{d}/result.png'); Image.fromarray(to_uint8(o['paste'])).save(f'{d}/paste.png')
+            Image.fromarray(img).save(f'{d}/edited.png', pnginfo=png_info())
+            Image.fromarray(to_uint8(o['result'])).save(f'{d}/result.png', pnginfo=png_info()); Image.fromarray(to_uint8(o['paste'])).save(f'{d}/paste.png', pnginfo=png_info())
             LR.save(f'{d}/layer.npz', o['alpha'], o['F'])
-            Image.fromarray(np.dstack([to_uint8(o['F']), to_uint8(o['alpha'])])).save(f'{d}/layer.png')
+            Image.fromarray(np.dstack([to_uint8(o['F']), to_uint8(o['alpha'])])).save(f'{d}/layer.png', pnginfo=png_info())
             with open(f'{d}/edits.json', 'w') as f: json.dump(dict(p, caption=o.get('caption', ''), options=E.opts), f, indent=1)
         print('[viewer] exported', d, flush=True)
         return png(img), d

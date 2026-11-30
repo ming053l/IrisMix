@@ -1,3 +1,5 @@
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
+# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
 """CPU tests of the failure paths (no GPU, no diffusion weights): a photo without a face, bad checkpoints, bad command-line
 edits and bad viewer requests must end in a clear message, and the files a fresh clone needs must be in the package.
 usage: python -m pytest tests/test_reliability.py -q"""

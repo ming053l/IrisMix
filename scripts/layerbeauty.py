@@ -1,3 +1,5 @@
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
+# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
 """LayerBeauty loader: one item with its layer and part weights (used by the tests; a starting point for your own code).
 
 The dataset is stored as Parquet on the Hub, with configs creative_scene and daily_scene; iter_hub() streams its rows.
