@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://ming053l.github.io/IrisMix/"><img src="https://img.shields.io/badge/Project-Page-c9606f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Project Page"></a>
-  <img src="https://img.shields.io/badge/arXiv-coming%20soon-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv (coming soon)">
+  <a href="https://arxiv.org/abs/2611.35956"><img src="https://img.shields.io/badge/arXiv-2611.35956-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv 2611.35956"></a>
   <a href="https://huggingface.co/ming0531/IrisMix"><img src="https://img.shields.io/badge/Weights-Hugging%20Face-ffcc4d?style=for-the-badge&logo=huggingface&logoColor=black" alt="Weights"></a>
   <a href="https://huggingface.co/datasets/ming0531/LayerBeauty"><img src="https://img.shields.io/badge/Dataset-LayerBeauty-ffcc4d?style=for-the-badge&logo=huggingface&logoColor=black" alt="LayerBeauty dataset"></a>
 </p>
@@ -37,7 +37,7 @@ page is served from this repository as well.
 - ✅ IrisMix Studio (browser interface)
 - ✅ ComfyUI nodes and an example workflow
 - ✅ LayerBeauty dataset and loader
-- ⬜ arXiv paper
+- ✅ [arXiv paper](https://arxiv.org/abs/2611.35956)
 
 ## Abstract
 
@@ -139,12 +139,14 @@ python -m pytest tests/test_viewer_gpu.py -q -s   # GPU: renders, occluders, re-
 
 ```bibtex
 @misc{lee2026irismix,
-  title  = {{IrisMix}: Compositional Makeup Transfer and Editing with Layered Diffusion},
-  author = {Lee, Chia-Ming and Chang, Ming-Ching and Li, Xin and
-            Shuai, Hong-Han and Liu, Yu-Lun and Hsu, Chih-Chung},
-  year   = {2026},
-  note   = {Preprint},
-  url    = {https://ming053l.github.io/IrisMix/}
+  title         = {{IrisMix}: Compositional Makeup Transfer and Editing with Layered Diffusion},
+  author        = {Lee, Chia-Ming and Chang, Ming-Ching and Li, Xin and
+                   Shuai, Hong-Han and Liu, Yu-Lun and Hsu, Chih-Chung},
+  year          = {2026},
+  eprint        = {2611.35956},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2611.35956}
 }
 ```
 
