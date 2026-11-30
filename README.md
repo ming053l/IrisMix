@@ -152,16 +152,16 @@ python -m pytest tests/test_viewer_gpu.py -q -s   # GPU: renders, occluders, re-
 
 ## License
 
-Code: Apache-2.0 ([LICENSE](LICENSE)). Weights and LayerBeauty: CC BY-NC 4.0, non-commercial use only. Third-party
+Code, weights and LayerBeauty: CC BY-NC 4.0 ([LICENSE](LICENSE)), non-commercial use only; see [Terms of use](#terms-of-use). Third-party
 models: [NOTICE](NOTICE). The example images in `assets/examples` and `tests/data` are from LayerBeauty (synthetic people)
 and follow its license.
 
 ## Terms of use
 
-By using the IrisMix weights or LayerBeauty you agree to the following.
+By using the IrisMix code, weights or LayerBeauty you agree to the following.
 
-- **Non-commercial only.** The weights and LayerBeauty are licensed under CC BY-NC 4.0 for non-commercial research and
-  education. Commercial use is not allowed: no selling, no paid products or services, and no training of models for
+- **Non-commercial only.** The code, the weights and LayerBeauty are licensed under CC BY-NC 4.0 for non-commercial
+  research and education. Commercial use is not allowed: no selling, no paid products or services, and no training of models for
   commercial use.
 - **No unlawful or harmful use.** Do not use IrisMix or LayerBeauty in ways that break the law or violate other people's
   rights, such as impersonation, deceptive face edits, harassment, or editing someone's photo without their consent.

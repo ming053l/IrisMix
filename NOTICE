@@ -1,7 +1,8 @@
 IrisMix
 Copyright 2026 The IrisMix Authors
 
-The source code in this repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+The source code in this repository is licensed under CC BY-NC 4.0 (see LICENSE), for non-commercial use only.
+Versions up to commit ca4283d (2026-11-27) were released under the Apache License, Version 2.0.
 
 The released IrisMix weights (weights/*.safetensors) are LoRA adapters and skip-connection weights for the FLUX.2 [klein]
 4B model. Their licence is set separately in weights/README.md.
