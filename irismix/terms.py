@@ -19,7 +19,8 @@ TERMS = f"""IrisMix terms of use. The code is licensed under {LICENSE}; the Iris
 - No unlawful or harmful use. Do not use IrisMix or LayerBeauty in ways that break the law or violate other people's
   rights, such as impersonation, deceptive face edits, harassment, or editing someone's photo without their consent.
   Label edited images where that matters.
-- Please cite the IrisMix paper if you use the code, weights or LayerBeauty: {PAPER}, {PAPER_URL}."""
+- Please cite the IrisMix paper if you use the code, weights or LayerBeauty: {PAPER}, {PAPER_URL}.
+- Commercial licensing of the weights or LayerBeauty: contact Chia-Ming Lee (zuw408421476@gmail.com)."""
 
 CITATION = """@misc{lee2026irismix,
   title         = {{IrisMix}: Compositional Makeup Transfer and Editing with Layered Diffusion},

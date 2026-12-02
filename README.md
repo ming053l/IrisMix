@@ -160,6 +160,8 @@ Third-party models: [NOTICE](NOTICE). The face parser required at inference is i
 only, so the pipeline as shipped is for non-commercial use. The example images in `assets/examples` and `tests/data` are
 from LayerBeauty (synthetic people) and follow its license.
 
+For commercial licensing of the IrisMix weights or LayerBeauty, please contact Chia-Ming Lee (zuw408421476@gmail.com).
+
 ## Responsible use and citation
 
 - **No unlawful or harmful use.** Do not use IrisMix or LayerBeauty in ways that break the law or violate other people's
