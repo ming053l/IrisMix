@@ -17,7 +17,10 @@
   <a href="https://ming053l.github.io/IrisMix/"><img src="https://img.shields.io/badge/Project-Page-c9606f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Project Page"></a>
   <a href="https://arxiv.org/abs/2611.35956"><img src="https://img.shields.io/badge/arXiv-2611.35956-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv 2611.35956"></a>
   <a href="https://huggingface.co/ming0531/IrisMix"><img src="https://img.shields.io/badge/Weights-Hugging%20Face-ffcc4d?style=for-the-badge&logo=huggingface&logoColor=black" alt="Weights"></a>
+  <a href="https://huggingface.co/spaces/ming0531/IrisMix"><img src="https://img.shields.io/badge/Demo-Hugging%20Face-ffcc4d?style=for-the-badge&logo=huggingface&logoColor=black" alt="Demo"></a>
   <a href="https://huggingface.co/datasets/ming0531/LayerBeauty"><img src="https://img.shields.io/badge/Dataset-LayerBeauty-ffcc4d?style=for-the-badge&logo=huggingface&logoColor=black" alt="LayerBeauty dataset"></a>
+  <a href="https://huggingface.co/datasets/ming0531/LayerBeauty"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2Fming0531%2FLayerBeauty%3Fexpand%3DdownloadsAllTime&query=%24.downloadsAllTime&label=Downloads&logo=huggingface&logoColor=black&color=ffcc4d&style=for-the-badge" alt="LayerBeauty downloads"></a>
+  <a href="https://huggingface.co/papers/2611.35956"><img src="https://img.shields.io/badge/HF%20Paper-2611.35956-ffcc4d?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face paper page"></a>
 </p>
 
 <p align="center">
