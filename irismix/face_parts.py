@@ -1,5 +1,5 @@
-# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
-# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: Apache-2.0
+# The weights and LayerBeauty are CC BY-NC 4.0 (non-commercial); no unlawful or harmful use; please cite arXiv 2611.35956.
 """Landmark part weights on a 512 x 512 face crop (decomposer part weights, renderer source conditions and captions):
   landmark_part_weights(p)  5 soft part weights (lips, eyes, brows, face, forehead), priority lips > eyes > brows > forehead > face,
                  summing to 1 per pixel; p = 478 MediaPipe landmarks in px of the 512 crop

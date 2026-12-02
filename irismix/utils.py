@@ -1,5 +1,5 @@
-# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
-# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: Apache-2.0
+# The weights and LayerBeauty are CC BY-NC 4.0 (non-commercial); no unlawful or harmful use; please cite arXiv 2611.35956.
 """Shared helpers of the inference path: session caches (LRU, read-only arrays, content keys), uint8 conversion, the
 1.9x face crop, Lab, and numpy <-> torch conversion of images in [-1, 1].
 numpy / OpenCV only at import time; torch is imported by the tensor helpers when they are called."""

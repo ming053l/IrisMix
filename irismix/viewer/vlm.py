@@ -1,5 +1,5 @@
-# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
-# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: Apache-2.0
+# The weights and LayerBeauty are CC BY-NC 4.0 (non-commercial); no unlawful or harmful use; please cite arXiv 2611.35956.
 """Optional VLM stylist for the viewer's look recommendation (e.g. a local Qwen VLM checkpoint; off unless --vlm is given).
 
 The model runs in a separate worker process (python -m irismix.viewer.vlm --worker), possibly from another environment with

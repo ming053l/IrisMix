@@ -1,10 +1,10 @@
-// IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0. Non-commercial use only; cite arXiv 2611.35956.
+// IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: Apache-2.0. Weights and LayerBeauty: CC BY-NC 4.0 (non-commercial). Please cite arXiv 2611.35956.
 // IrisMix Studio strings: English (default), Traditional Chinese, Japanese, Korean. {name} placeholders are filled by t().
 // Server results (recommendation reasons, shade-card notes) arrive as codes and are worded here, so switching the language
 // re-words them without recomputing anything.
 window.I18N = {
 en: {
-  'terms.line': 'IrisMix, its weights and LayerBeauty are for non-commercial research and education only (CC BY-NC 4.0). No commercial, unlawful or harmful use, such as impersonation or editing someone\'s photo without consent. Any work that uses them must cite the <a href="https://arxiv.org/abs/2611.35956" target="_blank" rel="noopener">IrisMix paper</a>.',
+  'terms.line': 'The IrisMix weights and LayerBeauty are for non-commercial research and education only (CC BY-NC 4.0; the code is Apache-2.0). No commercial, unlawful or harmful use, such as impersonation or editing someone\'s photo without consent. Any work that uses them should cite the <a href="https://arxiv.org/abs/2611.35956" target="_blank" rel="noopener">IrisMix paper</a>.',
   'btn.upload_ref': '⬆ Upload a look', 
   'status.mem': 'memory', 'btn.free': 'Free memory', 'btn.free_tip': 'unload the models and clear caches (your photo, result and kept looks stay)', 'toast.freed': 'Memory released: RAM {was} → {ram} GB, GPU {gpu} GB', 
   'btn.paste': '📋 Paste', 'btn.paste_ref': '📋 Paste a makeup photo', 'btn.paste_tip': 'paste an image from the clipboard', 'toast.clip_empty': 'No image in the clipboard — copy an image first', 'toast.clip_denied': 'The browser blocked clipboard access — press Ctrl+V instead', 
@@ -94,7 +94,7 @@ en: {
   'tour.10.t': '10 · Export', 'tour.10.b': 'Export saves the edited image, the render and the makeup layer. You can reopen this guide any time from the Guide button.'
 },
 zh: {
-  'terms.line': 'IrisMix、其權重與 LayerBeauty 僅限非商業的研究與教學用途（CC BY-NC 4.0）。禁止商業、違法或有害的用途，例如冒充他人或未經同意編輯他人照片。任何使用它們的研究或作品都必須引用 <a href="https://arxiv.org/abs/2611.35956" target="_blank" rel="noopener">IrisMix 論文</a>。',
+  'terms.line': 'IrisMix 權重與 LayerBeauty 僅限非商業的研究與教學用途（CC BY-NC 4.0；程式碼為 Apache-2.0）。禁止商業、違法或有害的用途，例如冒充他人或未經同意編輯他人照片。使用它們的研究或作品請引用 <a href="https://arxiv.org/abs/2611.35956" target="_blank" rel="noopener">IrisMix 論文</a>。',
   'btn.upload_ref': '⬆ 上傳妝容照片', 
   'status.mem': '記憶體', 'btn.free': '釋放記憶體', 'btn.free_tip': '卸載模型並清除快取（照片、結果和保留的妝容都會留著）', 'toast.freed': '已釋放記憶體：RAM {was} → {ram} GB，GPU {gpu} GB', 
   'btn.paste': '📋 貼上', 'btn.paste_ref': '📋 貼上妝容照片', 'btn.paste_tip': '從剪貼簿貼上圖片', 'toast.clip_empty': '剪貼簿裡沒有圖片，請先複製一張圖', 'toast.clip_denied': '瀏覽器擋住了剪貼簿，請改按 Ctrl+V', 
@@ -179,7 +179,7 @@ zh: {
   'tour.10.t': '10 · 匯出', 'tour.10.b': '「匯出」會儲存編輯後的圖、渲染結果和妝容圖層。隨時可以從「新手教學」按鈕重新打開這個導覽。'
 },
 ja: {
-  'terms.line': 'IrisMix、その重み、LayerBeauty は非営利の研究・教育目的に限って利用できます（CC BY-NC 4.0）。商用利用、違法・有害な利用（なりすまし、本人の同意のない写真の編集など）は禁止です。利用した研究や成果物では必ず <a href="https://arxiv.org/abs/2611.35956" target="_blank" rel="noopener">IrisMix 論文</a>を引用してください。',
+  'terms.line': 'IrisMix の重みと LayerBeauty は非営利の研究・教育目的に限って利用できます（CC BY-NC 4.0、コードは Apache-2.0）。商用利用、違法・有害な利用（なりすまし、本人の同意のない写真の編集など）は禁止です。利用した研究や成果物では <a href="https://arxiv.org/abs/2611.35956" target="_blank" rel="noopener">IrisMix 論文</a>を引用してください。',
   'btn.upload_ref': '⬆ メイク写真をアップロード', 
   'status.mem': 'メモリ', 'btn.free': 'メモリを解放', 'btn.free_tip': 'モデルをアンロードしキャッシュを消去（写真・結果・保存したルックは残ります）', 'toast.freed': 'メモリを解放しました：RAM {was} → {ram} GB、GPU {gpu} GB', 
   'btn.paste': '📋 貼り付け', 'btn.paste_ref': '📋 メイク写真を貼り付け', 'btn.paste_tip': 'クリップボードから画像を貼り付け', 'toast.clip_empty': 'クリップボードに画像がありません。先に画像をコピーしてください', 'toast.clip_denied': 'ブラウザがクリップボードへのアクセスをブロックしました。Ctrl+V を押してください', 
@@ -264,7 +264,7 @@ ja: {
   'tour.10.t': '10 · 書き出し', 'tour.10.b': '「書き出し」で編集した画像、レンダリング結果、メイクレイヤーを保存します。このガイドは「ガイド」ボタンからいつでも開けます。'
 },
 ko: {
-  'terms.line': 'IrisMix, 그 가중치와 LayerBeauty는 비상업적 연구와 교육 목적으로만 사용할 수 있습니다(CC BY-NC 4.0). 상업적, 불법적, 유해한 이용(사칭, 동의 없는 타인 사진 편집 등)은 금지됩니다. 이를 사용한 모든 연구와 결과물은 반드시 <a href="https://arxiv.org/abs/2611.35956" target="_blank" rel="noopener">IrisMix 논문</a>을 인용해야 합니다.',
+  'terms.line': 'IrisMix 가중치와 LayerBeauty는 비상업적 연구와 교육 목적으로만 사용할 수 있습니다(CC BY-NC 4.0, 코드는 Apache-2.0). 상업적, 불법적, 유해한 이용(사칭, 동의 없는 타인 사진 편집 등)은 금지됩니다. 이를 사용한 연구와 결과물에서는 <a href="https://arxiv.org/abs/2611.35956" target="_blank" rel="noopener">IrisMix 논문</a>을 인용해 주세요.',
   'btn.upload_ref': '⬆ 메이크업 사진 올리기', 
   'status.mem': '메모리', 'btn.free': '메모리 비우기', 'btn.free_tip': '모델을 내리고 캐시를 비웁니다 (사진, 결과, 저장한 룩은 유지)', 'toast.freed': '메모리를 비웠어요: RAM {was} → {ram} GB, GPU {gpu} GB', 
   'btn.paste': '📋 붙여넣기', 'btn.paste_ref': '📋 메이크업 사진 붙여넣기', 'btn.paste_tip': '클립보드에서 이미지 붙여넣기', 'toast.clip_empty': '클립보드에 이미지가 없어요. 먼저 이미지를 복사하세요', 'toast.clip_denied': '브라우저가 클립보드 접근을 막았어요. Ctrl+V를 눌러 주세요', 

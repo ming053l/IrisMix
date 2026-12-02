@@ -1,5 +1,5 @@
-# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
-# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: Apache-2.0
+# The weights and LayerBeauty are CC BY-NC 4.0 (non-commercial); no unlawful or harmful use; please cite arXiv 2611.35956.
 """GPU end-to-end test of the viewer engine (skipped without CUDA or the IrisMix weights): full renders with the bundled
 examples, the cached-reference path, design repositioning, occlusion-aware transfer (bangs), re-make-up with kept parts, look
 recommendation and, when IRISMIX_TEST_VLM points to a VLM folder, the stylist. IRISMIX_TEST_GLASSES may point to a photo with

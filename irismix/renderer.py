@@ -1,5 +1,5 @@
-# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
-# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: Apache-2.0
+# The weights and LayerBeauty are CC BY-NC 4.0 (non-commercial); no unlawful or harmful use; please cite arXiv 2611.35956.
 """Renderer: frozen FLUX.2-klein-4B + one rank-32 render LoRA + zero-init VAE skips from the pasted
 composite C (the one-step generator code of flux.py: VAE encode with encoder features, decode with skips).
 

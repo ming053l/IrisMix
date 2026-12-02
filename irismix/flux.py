@@ -1,5 +1,5 @@
-# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
-# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: Apache-2.0
+# The weights and LayerBeauty are CC BY-NC 4.0 (non-commercial); no unlawful or harmful use; please cite arXiv 2611.35956.
 """One-step FLUX.2-klein-4B generator shared by the decomposer (tasks decompose and harmonise, keyed 'E' and 'H' in the
 released checkpoints and in the prompt-embedding cache) and the renderer:
 VAE encode with encoder skip features, rectified-flow single step, decode with zero-initialised encoder -> decoder skips.

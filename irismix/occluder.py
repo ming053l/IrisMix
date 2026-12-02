@@ -1,5 +1,5 @@
-# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: CC-BY-NC-4.0
-# Non-commercial research and education only; no unlawful or harmful use; cite arXiv 2611.35956. See irismix/terms.py.
+# IrisMix - Copyright (c) 2026 The IrisMix Authors. SPDX-License-Identifier: Apache-2.0
+# The weights and LayerBeauty are CC BY-NC 4.0 (non-commercial); no unlawful or harmful use; please cite arXiv 2611.35956.
 """Occlusion-aware transfer: glasses or bangs are lifted off before transfer and put back on top afterwards.
 
   1. remove   the base FLUX.2-klein editor (no IrisMix LoRA; 4 steps, guidance 1.0) removes the occluder from the photo W;

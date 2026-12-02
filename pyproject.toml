@@ -7,7 +7,7 @@ name = "irismix"
 version = "1.0.0"
 description = "IrisMix: compositional makeup transfer with layered diffusion transformers"
 readme = "README.md"
-license = {text = "CC-BY-NC-4.0"}
+license = {text = "Apache-2.0"}
 requires-python = ">=3.10"
 dynamic = ["dependencies"]
 authors = [{name = "Chia-Ming Lee"}, {name = "Ming-Ching Chang"}, {name = "Xin Li"}, {name = "Hong-Han Shuai"}, {name = "Yu-Lun Liu"}, {name = "Chih-Chung Hsu"}]
